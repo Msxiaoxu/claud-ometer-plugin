@@ -1,0 +1,16 @@
+{
+  "name": "claud-ometer-mods",
+  "owner": {
+    "name": "Claud-ometer-cn"
+  },
+  "metadata": {
+    "description": "本地 Claude Code mod：Claud-ometer 原版网页仪表盘（浏览器窗口）+ 终端面板兜底。"
+  },
+  "plugins": [
+    {
+      "name": "claud-ometer",
+      "source": "./claud-ometer",
+      "description": "运行 /claud-ometer 打开原版 Claud-ometer 网页仪表盘（本地服务、浏览器窗口）：七页统计、时间筛选、三口径成本、定价来源、价格显隐、搜索详情、Cowork、ZIP 导入导出；终端面板兜底。"
+    }
+  ]
+}

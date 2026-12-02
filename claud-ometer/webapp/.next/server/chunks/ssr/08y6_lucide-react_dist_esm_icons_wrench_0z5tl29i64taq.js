@@ -1,0 +1,3 @@
+module.exports=[27572,a=>{"use strict";let b=(0,a.i(41501).f)("wrench",[["path",{d:"M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.106-3.105c.32-.322.863-.22.983.218a6 6 0 0 1-8.259 7.057l-7.91 7.91a1 1 0 0 1-2.999-3l7.91-7.91a6 6 0 0 1 7.057-8.259c.438.12.54.662.219.984z",key:"1ngwbx"}]]);a.s(["f",0,b],27572)}];
+
+//# sourceMappingURL=08y6_lucide-react_dist_esm_icons_wrench_0z5tl29i64taq.js.map

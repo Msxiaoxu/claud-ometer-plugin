@@ -1,0 +1,23 @@
+{
+  "/_global-error/page": "/_global-error",
+  "/_not-found/page": "/_not-found",
+  "/api/data-source/route": "/api/data-source",
+  "/api/desktop/route": "/api/desktop",
+  "/api/export/route": "/api/export",
+  "/api/import/route": "/api/import",
+  "/api/projects/route": "/api/projects",
+  "/api/sessions/[id]/route": "/api/sessions/[id]",
+  "/api/sessions/route": "/api/sessions",
+  "/api/stats/route": "/api/stats",
+  "/costs/page": "/costs",
+  "/data/page": "/data",
+  "/desktop/page": "/desktop",
+  "/favicon.ico/route": "/favicon.ico",
+  "/overview/page": "/overview",
+  "/page": "/",
+  "/pricing/page": "/pricing",
+  "/projects/[id]/page": "/projects/[id]",
+  "/projects/page": "/projects",
+  "/sessions/[id]/page": "/sessions/[id]",
+  "/sessions/page": "/sessions"
+}

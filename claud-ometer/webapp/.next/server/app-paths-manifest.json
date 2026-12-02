@@ -1,0 +1,23 @@
+{
+  "/_global-error/page": "app/_global-error/page.js",
+  "/_not-found/page": "app/_not-found/page.js",
+  "/api/data-source/route": "app/api/data-source/route.js",
+  "/api/desktop/route": "app/api/desktop/route.js",
+  "/api/export/route": "app/api/export/route.js",
+  "/api/import/route": "app/api/import/route.js",
+  "/api/projects/route": "app/api/projects/route.js",
+  "/api/sessions/[id]/route": "app/api/sessions/[id]/route.js",
+  "/api/sessions/route": "app/api/sessions/route.js",
+  "/api/stats/route": "app/api/stats/route.js",
+  "/costs/page": "app/costs/page.js",
+  "/data/page": "app/data/page.js",
+  "/desktop/page": "app/desktop/page.js",
+  "/favicon.ico/route": "app/favicon.ico/route.js",
+  "/overview/page": "app/overview/page.js",
+  "/page": "app/page.js",
+  "/pricing/page": "app/pricing/page.js",
+  "/projects/[id]/page": "app/projects/[id]/page.js",
+  "/projects/page": "app/projects/page.js",
+  "/sessions/[id]/page": "app/sessions/[id]/page.js",
+  "/sessions/page": "app/sessions/page.js"
+}
