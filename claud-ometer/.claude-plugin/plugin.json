@@ -1,6 +1,6 @@
 {
   "name": "claud-ometer",
-  "version": "0.3.1",
+  "version": "0.3.2",
   "description": "Claud-ometer：把原 Claud-ometer-cn 网页仪表盘完整搬进 Claude Code。运行 /claud-ometer 在浏览器窗口打开原版网页（总览/项目/会话/桌面版/费用/价格/数据、时间筛选、三口径成本、定价与导入导出）；终端面板保留为兜底。数据只读本机。",
   "author": {
     "name": "Claud-ometer-cn"
