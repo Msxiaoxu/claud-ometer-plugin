@@ -1,3 +1,5 @@
 Thumbs.db
 .DS_Store
 *.log
+claud-ometer/webapp/.next/server/route-cache/
+claud-ometer/webapp/.next/cache/
